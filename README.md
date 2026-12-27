@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="assets/profile.svg?v=2026-12-26" alt="Profile" width="100%">
+  <img src="assets/profile.svg?v=2026-12-27" alt="Profile" width="100%">
 </p>
